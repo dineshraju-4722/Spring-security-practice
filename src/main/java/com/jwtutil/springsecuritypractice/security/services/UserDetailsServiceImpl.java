@@ -1,10 +1,11 @@
 package com.jwtutil.springsecuritypractice.security.services;
 
 
+import com.jwtutil.springsecuritypractice.model.User;
 import com.jwtutil.springsecuritypractice.repositories.UserRepository;
 import jakarta.transaction.Transactional;
 import org.springframework.beans.factory.annotation.Autowired;
-import org.springframework.security.core.userdetails.User;
+//import org.springframework.security.core.userdetails.User;
 import org.springframework.security.core.userdetails.UserDetails;
 import org.springframework.security.core.userdetails.UserDetailsService;
 import org.springframework.security.core.userdetails.UsernameNotFoundException;
